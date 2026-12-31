@@ -1,0 +1,175 @@
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(145deg, #0c0c0e 0%, #1a1510 40%, #0e0e10 100%);
+  color: #f0f0f0;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Splash / Enter Page */
+.splash {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: #0a0a0a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+.splash.fade-out {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.splash-content {
+  text-align: center;
+  padding: 2rem;
+}
+
+.splash-logo {
+  width: 280px;
+  height: auto;
+  margin-bottom: 1.5rem;
+  filter: drop-shadow(0 4px 20px rgba(0,0,0,0.6));
+}
+
+.splash-content h1 {
+  font-size: 3.2rem;
+  font-weight: 300;
+  letter-spacing: 2px;
+  margin-bottom: 0.5rem;
+  color: #fff;
+}
+
+.splash-content p {
+  font-size: 1.2rem;
+  color: #e0c070;
+  margin-bottom: 2rem;
+  letter-spacing: 1px;
+}
+
+.enter-btn {
+  background: transparent;
+  color: #fff;
+  border: 2px solid #e0c070;
+  padding: 0.9rem 2.5rem;
+  font-size: 1.1rem;
+  letter-spacing: 2px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.enter-btn:hover {
+  background: #e0c070;
+  color: #000;
+  transform: scale(1.05);
+}
+
+/* Main Site */
+.main-site {
+  min-height: 100vh;
+}
+
+header {
+  background: rgba(10, 10, 10, 0.9);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #333;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+nav a {
+  color: #f0f0f0;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #e0c070;
+}
+
+.section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 5rem 2rem;
+  min-height: 60vh;
+}
+
+.section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  font-weight: 300;
+  border-bottom: 2px solid #e0c070;
+  display: inline-block;
+  padding-bottom: 0.3rem;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  background: #050505;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .splash-logo {
+    width: 200px;
+  }
+  .splash-content h1 {
+    font-size: 2.2rem;
+  }
+  .splash-content {
+    padding: 1.5rem;
+  }
+  nav {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  nav ul {
+    gap: 1.2rem;
+  }
+  .section {
+    padding: 3rem 1rem;
+  }
+}
